@@ -8,6 +8,8 @@ public class RedcomunitariaBackendApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(RedcomunitariaBackendApplication.class, args);
+
+		System.out.println("Hola mundo");
 	}
 
 }
